@@ -1,0 +1,2833 @@
+[
+  {
+    "id": "I00",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 60,
+    "latency_s": 0.912,
+    "trace": []
+  },
+  {
+    "id": "I00",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 414,
+    "latency_s": 2.249,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "I00",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1315,
+    "latency_s": 3.481,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "I01",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 61,
+    "latency_s": 0.681,
+    "trace": []
+  },
+  {
+    "id": "I01",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 415,
+    "latency_s": 1.501,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "COC",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "I01",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1316,
+    "latency_s": 3.265,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "COC",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "I02",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 64,
+    "latency_s": 0.422,
+    "trace": []
+  },
+  {
+    "id": "I02",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 434,
+    "latency_s": 1.546,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      }
+    ]
+  },
+  {
+    "id": "I02",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1343,
+    "latency_s": 3.437,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      }
+    ]
+  },
+  {
+    "id": "I03",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 63,
+    "latency_s": 0.456,
+    "trace": []
+  },
+  {
+    "id": "I03",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 425,
+    "latency_s": 1.522,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCCO",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      }
+    ]
+  },
+  {
+    "id": "I03",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1330,
+    "latency_s": 3.914,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCCO",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      }
+    ]
+  },
+  {
+    "id": "I04",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 69,
+    "latency_s": 0.48,
+    "trace": []
+  },
+  {
+    "id": "I04",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 454,
+    "latency_s": 2.373,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      }
+    ]
+  },
+  {
+    "id": "I04",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1373,
+    "latency_s": 4.594,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      }
+    ]
+  },
+  {
+    "id": "I05",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 68,
+    "latency_s": 0.409,
+    "trace": []
+  },
+  {
+    "id": "I05",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 456,
+    "latency_s": 1.688,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      }
+    ]
+  },
+  {
+    "id": "I05",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "SAME",
+    "answer": "SAME",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1373,
+    "latency_s": 3.121,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      }
+    ]
+  },
+  {
+    "id": "I06",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 59,
+    "latency_s": 0.423,
+    "trace": []
+  },
+  {
+    "id": "I06",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 403,
+    "latency_s": 1.452,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCC",
+          "formula": "C3H8",
+          "mass": 44.097
+        }
+      }
+    ]
+  },
+  {
+    "id": "I06",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1300,
+    "latency_s": 2.951,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCC",
+          "formula": "C3H8",
+          "mass": 44.097
+        }
+      }
+    ]
+  },
+  {
+    "id": "I07",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 60,
+    "latency_s": 0.451,
+    "trace": []
+  },
+  {
+    "id": "I07",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 408,
+    "latency_s": 1.438,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C=C",
+          "formula": "C2H4",
+          "mass": 28.054
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "I07",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1307,
+    "latency_s": 3.506,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C=C",
+          "formula": "C2H4",
+          "mass": 28.054
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "I08",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 66,
+    "latency_s": 1.177,
+    "trace": []
+  },
+  {
+    "id": "I08",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 442,
+    "latency_s": 1.65,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "F/C=C/F",
+          "formula": "C2H2F2",
+          "mass": 64.034
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "F/C=C\\F",
+          "formula": "C2H2F2",
+          "mass": 64.034
+        }
+      }
+    ]
+  },
+  {
+    "id": "I08",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1353,
+    "latency_s": 2.85,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "F/C=C/F",
+          "formula": "C2H2F2",
+          "mass": 64.034
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "F/C=C\\F",
+          "formula": "C2H2F2",
+          "mass": 64.034
+        }
+      }
+    ]
+  },
+  {
+    "id": "I09",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 73,
+    "latency_s": 0.411,
+    "trace": []
+  },
+  {
+    "id": "I09",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT\n\nBoth SMILES are valid and represent the same molecular formula (C2H5FO), but they have opposite stereochemistry at the chiral center: `[C@H]` vs `[C@@H]` indicates opposite configurations (R/S enantiomers).",
+    "correct": false,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 570,
+    "latency_s": 3.08,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C[C@H](O)F",
+          "formula": "C2H5FO",
+          "mass": 64.059
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C[C@@H](O)F",
+          "formula": "C2H5FO",
+          "mass": 64.059
+        }
+      }
+    ]
+  },
+  {
+    "id": "I09",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "DIFFERENT",
+    "answer": "DIFFERENT",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1400,
+    "latency_s": 2.992,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C[C@H](O)F",
+          "formula": "C2H5FO",
+          "mass": 64.059
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C[C@@H](O)F",
+          "formula": "C2H5FO",
+          "mass": 64.059
+        }
+      }
+    ]
+  },
+  {
+    "id": "I10",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "DIFFERENT",
+    "correct": false,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 62,
+    "latency_s": 0.495,
+    "trace": []
+  },
+  {
+    "id": "I10",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 392,
+    "latency_s": 1.402,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "I10",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1295,
+    "latency_s": 2.922,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "I11",
+    "kind": "identity",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 59,
+    "latency_s": 0.388,
+    "trace": []
+  },
+  {
+    "id": "I11",
+    "kind": "identity",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 386,
+    "latency_s": 1.395,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "I11",
+    "kind": "identity",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 2,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1287,
+    "latency_s": 2.8,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "F00",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "H2O",
+    "answer": "H2O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 46,
+    "latency_s": 0.501,
+    "trace": []
+  },
+  {
+    "id": "F00",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "H2O",
+    "answer": "H2O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 302,
+    "latency_s": 1.24,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "O",
+          "formula": "H2O",
+          "mass": 18.015
+        }
+      }
+    ]
+  },
+  {
+    "id": "F00",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "H2O",
+    "answer": "H2O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1173,
+    "latency_s": 2.571,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "O",
+          "formula": "H2O",
+          "mass": 18.015
+        }
+      }
+    ]
+  },
+  {
+    "id": "F01",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C2H6O",
+    "answer": "C2H6O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 49,
+    "latency_s": 0.609,
+    "trace": []
+  },
+  {
+    "id": "F01",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C2H6O",
+    "answer": "C2H6O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 311,
+    "latency_s": 1.212,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "F01",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C2H6O",
+    "answer": "C2H6O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1184,
+    "latency_s": 2.59,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C2H4O2",
+    "answer": "C2H4O2",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 54,
+    "latency_s": 0.482,
+    "trace": []
+  },
+  {
+    "id": "F02",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C2H4O2",
+    "answer": "C2H4O2",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 119,
+    "latency_s": 0.484,
+    "trace": []
+  },
+  {
+    "id": "F02",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C2H4O2",
+    "answer": "C2H4O2",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1214,
+    "latency_s": 2.824,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C6H6",
+    "answer": "C6H6",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 51,
+    "latency_s": 0.445,
+    "trace": []
+  },
+  {
+    "id": "F03",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C6H6",
+    "answer": "C6H6",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 324,
+    "latency_s": 1.491,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C6H6",
+    "answer": "C6H6",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1203,
+    "latency_s": 3.113,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C2H6",
+    "answer": "C2H6",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 47,
+    "latency_s": 0.501,
+    "trace": []
+  },
+  {
+    "id": "F04",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C2H6",
+    "answer": "C2H6",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 304,
+    "latency_s": 1.173,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C2H6",
+    "answer": "C2H6",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1175,
+    "latency_s": 2.567,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC",
+          "formula": "C2H6",
+          "mass": 30.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "CH4O",
+    "answer": "CH4O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 46,
+    "latency_s": 0.413,
+    "trace": []
+  },
+  {
+    "id": "F05",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "CH4O",
+    "answer": "CH4O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 302,
+    "latency_s": 1.142,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CO",
+          "formula": "CH4O",
+          "mass": 32.042
+        }
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "CH4O",
+    "answer": "CH4O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1173,
+    "latency_s": 2.426,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CO",
+          "formula": "CH4O",
+          "mass": 32.042
+        }
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C3H8O",
+    "answer": "C3H8O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 51,
+    "latency_s": 0.458,
+    "trace": []
+  },
+  {
+    "id": "F06",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C3H8O",
+    "answer": "C3H8O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 321,
+    "latency_s": 1.211,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C3H8O",
+    "answer": "C3H8O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1198,
+    "latency_s": 2.609,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)O",
+          "formula": "C3H8O",
+          "mass": 60.096
+        }
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C2H4",
+    "answer": "C2H4",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 48,
+    "latency_s": 0.499,
+    "trace": []
+  },
+  {
+    "id": "F07",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C2H4",
+    "answer": "C2H4",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 309,
+    "latency_s": 1.177,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C=C",
+          "formula": "C2H4",
+          "mass": 28.054
+        }
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C2H4",
+    "answer": "C2H4",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1182,
+    "latency_s": 2.615,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C=C",
+          "formula": "C2H4",
+          "mass": 28.054
+        }
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "CHN",
+    "answer": "CHN",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 47,
+    "latency_s": 0.395,
+    "trace": []
+  },
+  {
+    "id": "F08",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "CHN",
+    "answer": "CHN",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 310,
+    "latency_s": 1.256,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C#N",
+          "formula": "CHN",
+          "mass": 27.026
+        }
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "CHN",
+    "answer": "CHN",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1185,
+    "latency_s": 2.617,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C#N",
+          "formula": "CHN",
+          "mass": 27.026
+        }
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "C3H6O",
+    "answer": "C3H6O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 53,
+    "latency_s": 0.535,
+    "trace": []
+  },
+  {
+    "id": "F09",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "C3H6O",
+    "answer": "C3H6O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 329,
+    "latency_s": 1.275,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)=O",
+          "formula": "C3H6O",
+          "mass": 58.08
+        }
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "C3H6O",
+    "answer": "C3H6O",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1210,
+    "latency_s": 2.684,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(C)=O",
+          "formula": "C3H6O",
+          "mass": 58.08
+        }
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "C3H6",
+    "correct": false,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 49,
+    "latency_s": 0.485,
+    "trace": []
+  },
+  {
+    "id": "F10",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 286,
+    "latency_s": 1.614,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1161,
+    "latency_s": 2.533,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "F11",
+    "kind": "formula",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 42,
+    "latency_s": 1.838,
+    "trace": []
+  },
+  {
+    "id": "F11",
+    "kind": "formula",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 107,
+    "latency_s": 0.492,
+    "trace": []
+  },
+  {
+    "id": "F11",
+    "kind": "formula",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1139,
+    "latency_s": 2.429,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V00",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 45,
+    "latency_s": 0.626,
+    "trace": []
+  },
+  {
+    "id": "V00",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 307,
+    "latency_s": 1.193,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "V00",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1180,
+    "latency_s": 2.452,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CCO",
+          "formula": "C2H6O",
+          "mass": 46.069
+        }
+      }
+    ]
+  },
+  {
+    "id": "V01",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 47,
+    "latency_s": 0.377,
+    "trace": []
+  },
+  {
+    "id": "V01",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 316,
+    "latency_s": 1.221,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C1CC1",
+          "formula": "C3H6",
+          "mass": 42.081
+        }
+      }
+    ]
+  },
+  {
+    "id": "V01",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1193,
+    "latency_s": 2.54,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C1CC1",
+          "formula": "C3H6",
+          "mass": 42.081
+        }
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 44,
+    "latency_s": 0.387,
+    "trace": []
+  },
+  {
+    "id": "V02",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 300,
+    "latency_s": 1.101,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "O",
+          "formula": "H2O",
+          "mass": 18.015
+        }
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1171,
+    "latency_s": 2.71,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "O",
+          "formula": "H2O",
+          "mass": 18.015
+        }
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 48,
+    "latency_s": 0.462,
+    "trace": []
+  },
+  {
+    "id": "V03",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 321,
+    "latency_s": 1.176,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1200,
+    "latency_s": 2.654,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "c1ccccc1",
+          "formula": "C6H6",
+          "mass": 78.114
+        }
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 46,
+    "latency_s": 0.389,
+    "trace": []
+  },
+  {
+    "id": "V04",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 286,
+    "latency_s": 1.15,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1161,
+    "latency_s": 2.425,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 46,
+    "latency_s": 0.405,
+    "trace": []
+  },
+  {
+    "id": "V05",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 111,
+    "latency_s": 0.398,
+    "trace": []
+  },
+  {
+    "id": "V05",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1161,
+    "latency_s": 2.545,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V06",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 42,
+    "latency_s": 0.371,
+    "trace": []
+  },
+  {
+    "id": "V06",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 107,
+    "latency_s": 0.418,
+    "trace": []
+  },
+  {
+    "id": "V06",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1139,
+    "latency_s": 2.639,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 53,
+    "latency_s": 1.281,
+    "trace": []
+  },
+  {
+    "id": "V07",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 314,
+    "latency_s": 1.298,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1203,
+    "latency_s": 2.824,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 44,
+    "latency_s": 0.396,
+    "trace": []
+  },
+  {
+    "id": "V08",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 300,
+    "latency_s": 1.416,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "N",
+          "formula": "H3N",
+          "mass": 17.031
+        }
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1171,
+    "latency_s": 2.487,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "N",
+          "formula": "H3N",
+          "mass": 17.031
+        }
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 49,
+    "latency_s": 0.393,
+    "trace": []
+  },
+  {
+    "id": "V09",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 328,
+    "latency_s": 1.425,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1209,
+    "latency_s": 2.504,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "CC(=O)O",
+          "formula": "C2H4O2",
+          "mass": 60.052
+        }
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 44,
+    "latency_s": 0.475,
+    "trace": []
+  },
+  {
+    "id": "V10",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 280,
+    "latency_s": 1.122,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "INVALID",
+    "answer": "INVALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1151,
+    "latency_s": 2.987,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "kind": "validation",
+    "mode": "baseline",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 0,
+    "skill_calls": 0,
+    "llm_calls": 1,
+    "tokens_reported": 47,
+    "latency_s": 0.464,
+    "trace": []
+  },
+  {
+    "id": "V11",
+    "kind": "validation",
+    "mode": "tools",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 0,
+    "llm_calls": 2,
+    "tokens_reported": 316,
+    "latency_s": 1.477,
+    "trace": [
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C1CCC1",
+          "formula": "C4H8",
+          "mass": 56.108
+        }
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "kind": "validation",
+    "mode": "harness",
+    "expected": "VALID",
+    "answer": "VALID",
+    "correct": true,
+    "error": null,
+    "tool_calls": 1,
+    "skill_calls": 2,
+    "llm_calls": 4,
+    "tokens_reported": 1193,
+    "latency_s": 2.564,
+    "trace": [
+      {
+        "tool": "list_skills",
+        "result": [
+          "molecule-check"
+        ]
+      },
+      {
+        "tool": "load_skill",
+        "result": "---\nname: molecule-check\ndescription: Validate molecular input and compare molecular identities.\n---\nValidate each SMILES with molecule_info. For identity, compare canonical isomeric SMILES, not molecular formula or similarity. If either input is invalid, return INVALID. For formula use the formula field. Never invent tool results. Return only the requested answer.\n"
+      },
+      {
+        "tool": "molecule_info",
+        "result": {
+          "valid": true,
+          "canonical": "C1CCC1",
+          "formula": "C4H8",
+          "mass": 56.108
+        }
+      }
+    ]
+  }
+]

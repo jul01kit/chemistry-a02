@@ -1,0 +1,11 @@
+rdkit
+openai>=1.68,<3
+python-dotenv
+pandas
+matplotlib
+jupyterlab
+langchain>=1,<2
+langchain-openai>=1,<2
+langchain-mcp-adapters>=0.1,<1
+fastmcp>=2,<4
+httpx
